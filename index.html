@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Professional Portfolio for Developers, Designers, and Creatives" />
+  <title>Shahzair | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-gray-900 text-white transition-colors duration-300">
+
+  <!-- HEADER / NAVBAR -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-gray-950/80 backdrop-blur-md border-b border-gray-800 shadow-lg transition-all duration-500">
+    <div class="max-w-7xl mx-auto flex items-center justify-between py-4 px-6 md:px-12">
+      <a href="#" class="flex items-center gap-2 text-2xl font-bold text-white hover:text-indigo-500 transition">
+        <span class="bg-indigo-600 text-white px-2 py-1 rounded-lg">SZ</span>
+        <span>Portfolio</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-gray-300">
+        <a href="#home" class="hover:text-indigo-400 transition">Home</a>
+        <a href="#about" class="hover:text-indigo-400 transition">About</a>
+        <a href="#skills" class="hover:text-indigo-400 transition">Skills</a>
+        <a href="#projects" class="hover:text-indigo-400 transition">Projects</a>
+        <a href="#services" class="hover:text-indigo-400 transition">Services</a>
+        <a href="#contact" class="hover:text-indigo-400 transition">Contact</a>
+      </nav>
+      <a href="#contact" class="hidden md:inline-block px-5 py-2 bg-indigo-600 text-white rounded-lg font-semibold shadow-md hover:bg-indigo-700 transition-all duration-300 hover:scale-105">
+        Let’s Connect
+      </a>
+      <button id="mode-toggle" class="md:hidden flex flex-col gap-1 focus:outline-none">
+        <span class="w-6 h-0.5 bg-white"></span>
+        <span class="w-6 h-0.5 bg-white"></span>
+        <span class="w-6 h-0.5 bg-white"></span>
+      </button>
+      <button id="menu-btn" class="md:hidden flex flex-col gap-1 focus:outline-none">
+        <span class="w-6 h-0.5 bg-white"></span>
+        <span class="w-6 h-0.5 bg-white"></span>
+        <span class="w-6 h-0.5 bg-white"></span>
+      </button>
+    </div>
+    <nav id="mobile-menu" class="hidden md:hidden flex flex-col bg-gray-900 text-gray-200 border-t border-gray-800 py-6 px-6 space-y-4">
+      <a href="#home" class="hover:text-indigo-400 transition">Home</a>
+      <a href="#about" class="hover:text-indigo-400 transition">About</a>
+      <a href="#skills" class="hover:text-indigo-400 transition">Skills</a>
+      <a href="#projects" class="hover:text-indigo-400 transition">Projects</a>
+      <a href="#services" class="hover:text-indigo-400 transition">Services</a>
+      <a href="#contact" class="hover:text-indigo-400 transition">Contact</a>
+      <a href="#contact" class="block px-5 py-2 bg-indigo-600 text-center rounded-lg text-white font-semibold hover:bg-indigo-700 transition-all duration-300">
+        Let’s Connect
+      </a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="relative min-h-screen flex flex-col-reverse md:flex-row items-center justify-center bg-gradient-to-b from-black via-gray-900 to-black text-white overflow-hidden px-6 md:px-12">
+    <!-- Background Glows -->
+    <div class="absolute inset-0 -z-10">
+      <div class="absolute top-1/3 left-1/2 w-72 h-72 bg-indigo-600/30 rounded-full blur-3xl animate-pulse-slow"></div>
+      <div class="absolute bottom-1/4 right-1/3 w-60 h-60 bg-purple-500/30 rounded-full blur-3xl animate-pulse-slow"></div>
+    </div>
+
+    <div class="text-center md:text-left max-w-2xl md:w-1/2 z-10">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+        Hi, I'm <span class="text-indigo-500">Shah Zair</span>
+      </h1>
+      <h2 class="text-xl md:text-2xl text-gray-300 mb-8">
+        Crafting modern, responsive, and performance‑driven web experiences 🚀
+      </h2>
+      <p class="text-gray-400 mb-10">
+        Passionate about designing elegant frontends and developing smart, scalable solutions that merge creativity with technology.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4">
+        <a href="#projects" class="px-8 py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold rounded-full transition-all duration-300 shadow-lg hover:shadow-indigo-500/30">
+          View My Work
+        </a>
+        <a href="#contact" class="px-6 py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold rounded-xl shadow-md transition-all duration-300 hover:scale-105">
+          Let’s Connect
+        </a>
+      </div>
+    </div>
+
+      <!-- HERO image wrapper -->
+    <div class="mb-10 md:mb-0 md:ml-16 relative z-0 group">
+      <div class="relative w-24 h-24 sm:w-48 sm:h-48 md:w-80 md:h-80 rounded-full overflow-hidden shadow-2xl">
+        <div class="absolute inset-0 rounded-full p-[4px] bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 animate-border-spin"></div>
+        <div class="absolute inset-[4px] bg-black rounded-full overflow-hidden">
+          <img src="/assets/pic.png"
+              class="hero-image-wrapper w-full h-full max-w-full max-h-full object-cover object-center"
+              alt="Hero image" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="relative bg-gray-950 text-gray-200 py-24 px-6 md:px-16 overflow-hidden">
+    <div class="absolute top-0 left-0 w-72 h-72 bg-indigo-600/20 rounded-full blur-3xl -z-10"></div>
+    <div class="absolute bottom-0 right-0 w-96 h-96 bg-purple-600/20 rounded-full blur-3xl -z-10"></div>
+    <div class="max-w-5xl mx-auto text-center md:text-left flex flex-col md:flex-row items-center gap-12">
+      <div class="relative flex-shrink-0 mb-8 md:mb-0">
+        <div class="w-32 h-32 sm:w-48 sm:h-48 md:w-80 md:h-80 rounded-2xl overflow-hidden shadow-xl border border-gray-700 hover:border-indigo-500 transition-all duration-500">
+          <img src="/assets/SHAHZAIR PIC.png" alt="About Shah Zair"
+               class="w-full h-full object-cover object-center" />
+        </div>
+      </div>
+      <div>
+        <h2 class="text-4xl md:text-5xl font-extrabold mb-6 text-white">
+          About <span class="text-indigo-500">Me</span>
+        </h2>
+        <p class="text-gray-400 leading-relaxed text-lg mb-6">
+          I'm a passionate <span class="text-white font-medium">Front‑End Developer</span> and <span class="text-white font-medium">WordPress Designer</span> dedicated to building visually appealing, responsive, and performance‑optimized websites.
+        </p>
+        <p class="text-gray-400 leading-relaxed text-lg mb-8">
+          With hands‑on experience in modern web technologies and a continuous drive for learning, I strive to blend creativity with technical precision — turning ideas into impactful digital experiences.
+        </p>
+        <div class="flex flex-wrap justify-center md:justify-start gap-6 text-center">
+          <div>
+            <h3 class="text-3xl font-bold text-indigo-500">2+</h3>
+            <p class="text-gray-400">Years of Learning</p>
+          </div>
+          <div>
+            <h3 class="text-3xl font-bold text-indigo-500">15+</h3>
+            <p class="text-gray-400">Projects Completed</p>
+          </div>
+          <div>
+            <h3 class="text-3xl font-bold text-indigo-500">5+</h3>
+            <p class="text-gray-400">Tools Mastered</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="bg-[#0a0a0a] py-24">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-6 relative inline-block">
+        My Skills & Expertise
+        <span class="block w-24 h-1 bg-blue-500 mx-auto mt-3 rounded-full"></span>
+      </h2>
+      <p class="text-gray-400 max-w-3xl mx-auto mb-10 text-lg">
+        I specialize in building responsive, fast, and visually captivating websites that balance creativity with technology.
+      </p>
+      <a href="/assets/Shahzair.pdf" download class="inline-block mb-14 bg-gradient-to-r from-blue-500 via-cyan-400 to-purple-500 text-black font-semibold py-3 px-8 rounded-full shadow-lg transition transform hover:scale-105 hover:shadow-[0_0_25px_#00FFFF]">
+        🚀 Download Resume
+      </a>
+      <h3 class="text-3xl font-semibold text-white mb-8">🧩 Technical Skills</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+        <div class="skill-card bg-[#111] border border-gray-800 rounded-2xl shadow-lg p-8 hover:shadow-[0_0_25px_#00FFFF] transition transform hover:-translate-y-2">
+          <div class="text-[#00FFFF] text-5xl mb-4">💻</div>
+          <h3 class="text-xl font-semibold text-white mb-2">Web Development</h3>
+          <p class="text-gray-400 text-sm mb-4">HTML, CSS, JavaScript, React, and Tailwind for responsive designs.</p>
+          <div class="relative w-full bg-gray-800 rounded-full h-2.5 overflow-hidden">
+            <div class="progress bg-[#00FFFF] h-2.5 rounded-full w-0 transition-all duration-1000 ease-out" data-width="92"></div>
+          </div>
+          <span class="counter text-[#00FFFF] font-semibold mt-3 block text-lg">0%</span>
+        </div>
+
+        <div class="skill-card bg-[#111] border border-gray-800 rounded-2xl shadow-lg p-8 hover:shadow-[0_0_25px_#FF00FF] transition transform hover:-translate-y-2">
+          <div class="text-[#FF00FF] text-5xl mb-4">🎨</div>
+          <h3 class="text-xl font-semibold text-white mb-2">UI / UX Design</h3>
+          <p class="text-gray-400 text-sm mb-4">Designing sleek, accessible, and user‑focused interfaces.</p>
+          <div class="relative w-full bg-gray-800 rounded-full h-2.5 overflow-hidden">
+            <div class="progress bg-[#FF00FF] h-2.5 rounded-full w-0 transition-all duration-1000 ease-out" data-width="80"></div>
+          </div>
+          <span class="counter text-[#FF00FF] font-semibold mt-3 block text-lg">0%</span>
+        </div>
+
+        <div class="skill-card bg-[#111] border border-gray-800 rounded-2xl shadow-lg p-8 hover:shadow-[0_0_25px_#FFD700] transition transform hover:-translate-y-2">
+          <div class="text-[#FFD700] text-5xl mb-4">⚙️</div>
+          <h3 class="text-xl font-semibold text-white mb-2">Backend Development</h3>
+          <p class="text-gray-400 text-sm mb-4">Node.js, Express, and MySQL for powerful server-side apps.</p>
+          <div class="relative w-full bg-gray-800 rounded-full h-2.5 overflow-hidden">
+            <div class="progress bg-[#FFD700] h-2.5 rounded-full w-0 transition-all duration-1000 ease-out" data-width="70"></div>
+          </div>
+          <span class="counter text-[#FFD700] font-semibold mt-3 block text-lg">0%</span>
+        </div>
+      </div>
+      <h3 class="text-3xl font-semibold text-white mb-8">🤝 Soft Skills</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="skill-card bg-[#111] border border-gray-800 rounded-2xl shadow-lg p-8 hover:shadow-[0_0_25px_#00FFFF] transition transform hover:-translate-y-2">
+          <div class="text-[#00FFFF] text-5xl mb-4">🗣️</div>
+          <h3 class="text-xl font-semibold text-white mb-2">Communication</h3>
+          <p class="text-gray-400 text-sm">Clear and effective collaboration with clients and teams for successful project outcomes.</p>
+        </div>
+        <div class="skill-card bg-[#111] border border-gray-800 rounded-2xl shadow-lg p-8 hover:shadow-[0_0_25px_#FF00FF] transition transform hover:-translate-y-2">
+          <div class="text-[#FF00FF] text-5xl mb-4">💡</div>
+          <h3 class="text-xl font-semibold text-white mb-2">Problem Solving</h3>
+          <p class="text-gray-400 text-sm">Analytical approach to challenges with creative solutions and attention to detail.</p>
+        </div>
+        <div class="skill-card bg-[#111] border border-gray-800 rounded-2xl shadow-lg p-8 hover:shadow-[0_0_25px_#FFD700] transition transform hover:-translate-y-2">
+          <div class="text-[#FFD700] text-5xl mb-4">🤝</div>
+          <h3 class="text-xl font-semibold text-white mb-2">Teamwork</h3>
+          <p class="text-gray-400 text-sm">Thrives in collaborative environments that encourage innovation and learning.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="relative bg-gray-950 text-gray-200 py-24 px-6 md:px-16 overflow-hidden">
+    <div class="absolute top-0 right-0 w-80 h-80 bg-indigo-600/20 rounded-full blur-3xl -z-10"></div>
+    <div class="absolute bottom-0 left-0 w-96 h-96 bg-purple-600/20 rounded-full blur-3xl -z-10"></div>
+    <div class="max-w-5xl mx-auto text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-4">
+        My <span class="text-indigo-500">Projects</span>
+      </h2>
+      <p class="text-gray-400 text-lg max-w-2xl mx-auto">
+        Here are some of my favorite projects that showcase my creativity, design sense, and technical expertise.
+      </p>
+    </div>
+    <div class="max-w-6xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-10">
+      <div class="group relative bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden shadow-lg hover:shadow-indigo-600/30 transition-all duration-500 hover:-translate-y-2">
+        <img src="/assets/tailwind p 1.png" alt="Project 1" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110">
+        <div class="p-6">
+          <h3 class="text-2xl font-semibold text-white mb-2">Portfolio Website</h3>
+          <p class="text-gray-400 mb-4 text-sm leading-relaxed">
+            A modern and responsive portfolio site built using Tailwind CSS and custom animations to highlight creative work.
+          </p>
+          <a href="#" class="inline-flex items-center text-indigo-500 font-medium hover:underline">
+            View Project →
+          </a>
+        </div>
+      </div>
+      <div class="group relative bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden shadow-lg hover:shadow-indigo-600/30 transition-all duration-500 hover:-translate-y-2">
+        <img src="/assets/Screenshot 2025-09-18 203714.png" alt="Project 2" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110">
+        <div class="p-6">
+          <h3 class="text-2xl font-semibold text-white mb-2">Quiz App</h3>
+          <p class="text-gray-400 mb-4 text-sm leading-relaxed">
+            Interactive quiz web app with dynamic question loading, timer, and score tracking built in JavaScript and Tailwind.
+          </p>
+          <a href="#" class="inline-flex items-center text-indigo-500 font-medium hover:underline">
+            View Project →
+          </a>
+        </div>
+      </div>
+      <div class="group relative bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden shadow-lg hover:shadow-indigo-600/30 transition-all duration-500 hover:-translate-y-2">
+        <img src="project3.jpg" alt="Project 3" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110">
+        <div class="p-6">
+          <h3 class="text-2xl font-semibold text-white mb-2">Business Template</h3>
+          <p class="text-gray-400 mb-4 text-sm leading-relaxed">
+            A sleek business website template optimized for SEO and built for maximum performance using modern web tools.
+          </p>
+          <a href="#" class="inline-flex items-center text-indigo-500 font-medium hover:underline">
+            View Project →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="relative bg-gray-950 text-gray-200 py-24 px-6 md:px-16 overflow-hidden">
+    <div class="absolute top-0 right-0 w-80 h-80 bg-indigo-600/20 rounded-full blur-3xl -z-10"></div>
+    <div class="absolute bottom-0 left-0 w-96 h-96 bg-purple-600/20 rounded-full blur-3xl -z-10"></div>
+    <div class="max-w-5xl mx-auto text-center mb-16" data-aos="fade-up">
+      <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-4">
+        My <span class="text-indigo-500">Services</span>
+      </h2>
+      <p class="text-gray-400 text-lg max-w-2xl mx-auto">
+        I provide end-to-end web solutions — from design to deployment — ensuring every project is beautiful, functional, and built for performance.
+      </p>
+    </div>
+    <div class="max-w-6xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-10">
+      <div class="group bg-gray-900 border border-gray-800 rounded-2xl p-8 text-center hover:shadow-indigo-600/30 shadow-lg transition-all duration-500 hover:-translate-y-2" data-aos="fade-up" data-aos-delay="100">
+        <div class="flex justify-center mb-6">
+          <div class="bg-indigo-600/20 p-4 rounded-full group-hover:bg-indigo-600/30 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-indigo-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </div>
+        </div>
+        <h3 class="text-2xl font-semibold text-white mb-3">Web Development</h3>
+        <p class="text-gray-400 leading-relaxed text-sm">
+          Crafting modern, fast, and secure websites using the latest technologies like Tailwind CSS, JavaScript, and React for seamless performance.
+        </p>
+      </div>
+      <div class="group bg-gray-900 border border-gray-800 rounded-2xl p-8 text-center hover:shadow-indigo-600/30 shadow-lg transition-all duration-500 hover:-translate-y-2" data-aos="fade-up" data-aos-delay="200">
+        <div class="flex justify-center mb-6">
+          <div class="bg-indigo-600/20 p-4 rounded-full group-hover:bg-indigo-600/30 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-indigo-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 17L15 12l-5.25-5" />
+            </svg>
+          </div>
+        </div>
+        <h3 class="text-2xl font-semibold text-white mb-3">UI/UX Design</h3>
+        <p class="text-gray-400 leading-relaxed text-sm">
+          Designing clean and user-friendly interfaces that focus on usability, engagement, and brand personality to deliver great user experiences.
+        </p>
+      </div>
+      <div class="group bg_gray-900 border border-gray-800 rounded-2xl p-8 text-center hover:shadow-indigo-600/30 shadow-lg transition-all duration-500 hover:-translate-y-2" data-aos="fade-up" data-aos-delay="300">
+        <div class="flex justify-center mb-6">
+          <div class="bg-indigo-600/20 p-4 rounded-full group-hover:bg-indigo-600/30 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-indigo-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v8m4-4H8" />
+            </svg>
+          </div>
+        </div>
+        <h3 class="text-2xl font-semibold text-white mb-3">SEO & Optimization</h3>
+        <p class="text-gray-400 leading-relaxed text-sm">
+          Enhancing website speed, SEO rankings, and mobile responsiveness to ensure your site performs well across all devices and platforms.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="relative bg-gray-950 text-gray-200 py-24 px-6 md:px-16 overflow-hidden">
+    <div class="absolute top-0 right-0 w-96 h-96 bg-indigo-600/20 rounded-full blur-3xl -z-10"></div>
+    <div class="absolute bottom-0 left-0 w-96 h-96 bg-purple-600/20 rounded-full blur-3xl -z-10"></div>
+    <div class="max-w-4xl mx-auto text-center mb-14" data-aos="fade-up">
+      <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-4">
+        Let’s <span class="text-indigo-500">Connect</span>
+      </h2>
+      <p class="text-gray-400 text-lg max-w-2xl mx-auto">
+        Have a project in mind or just want to say hello? Fill out the form below or reach me directly via email — I’d love to hear from you!
+      </p>
+    </div>
+    <div class="max-w-3xl mx-auto bg-gray-900/60 border border-gray-800 rounded-3xl p-10 backdrop-blur-md shadow-lg" data-aos="fade-up" data-aos-delay="100">
+      <form id="contact-form" method="POST" class="space-y-6">
+        <div>
+          <label for="name" class="block text-gray-300 font-medium mb-2">Your Name</label>
+          <input type="text" id="name" name="name" required
+                 class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700 focus:outline-none focus:border-indigo-500 text-gray-200 placeholder-gray-500">
+        </div>
+        <div>
+          <label for="email" class="block text-gray-300 font-medium mb-2">Email Address</label>
+          <input type="email" id="email" name="_replyto" required
+                 class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700 focus:outline-none focus:border-indigo-500 text-gray-200 placeholder-gray-500">
+        </div>
+        <div>
+          <label for="message" class="block text-gray-300 font-medium mb-2">Message</label>
+          <textarea id="message" name="message" rows="5" required
+                    class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700 focus:outline-none focus:border-indigo-500 text-gray-200 placeholder-gray-500 resize-none"></textarea>
+        </div>
+        <div class="text-center">
+          <button id="contact-btn" type="submit"
+                  class="px-8 py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold rounded-xl shadow-md transition-all duration-300 hover:scale-105">
+            Send Message
+          </button>
+        </div>
+      </form>
+      <div id="contact-msg" class="mt-4 text-center text-gray-300"></div>
+    </div>
+    <div class="max-w-4xl mx-auto text-center mt-12 text-gray-400" data-aos="fade-up" data-aos-delay="200">
+      <p>Or reach out directly:</p>
+      <p class="mt-2">
+        <a href="mailto:Shahzair18@email.com" class="text-indigo-400 hover:text-indigo-300 transition">
+          Shahzair18@email.com
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <footer class="bg-gray-950 border-t border-gray-800 text-gray-300 py-10">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 grid md:grid-cols-3 gap-8 items-start">
+      <div>
+        <a href="#" class="flex items-center gap-2 text-2xl font-bold text-white hover:text-indigo-500 transition">
+          <span class="bg-indigo-600 text-white px-2 py-1 rounded-lg">SZ</span>
+          <span>Portfolio</span>
+        </a>
+        <p class="mt-4 text-gray-400 leading-relaxed">
+          Crafting digital experiences with clean design, powerful functionality, and a creative touch.
+        </p>
+      </div>
+      <div>
+        <h3 class="text-white text-lg font-semibold mb-4">Quick Links</h3>
+        <ul class="space-y-2">
+          <li><a href="#home" class="hover:text-indigo-400 transition">Home</a></li>
+          <li><a href="#about" class="hover:text-indigo-400 transition">About</a></li>
+          <li><a href="#projects" class="hover:text-indigo-400 transition">Projects</a></li>
+          <li><a href="#services" class="hover:text-indigo-400 transition">Services</a></li>
+          <li><a href="#contact" class="hover:text-indigo-400 transition">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-white text-lg font-semibold mb-4">Connect With Me</h3>
+        <p class="text-gray-400 mb-4">Let’s stay connected and create something amazing together!</p>
+        <div class="flex gap-4">
+          <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 hover:bg-indigo-600 rounded-full transition-all duration-300">
+            <i class="fab fa-github text-white text-lg"></i>
+          </a>
+          <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 hover:bg-indigo-600 rounded-full transition-all duration-300">
+            <i class="fab fa-linkedin-in text-white text-lg"></i>
+          </a>
+          <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 hover:bg-indigo-600 rounded-full transition-all duration-300">
+            <i class="fab fa-twitter text-white text-lg"></i>
+          </a>
+          <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 hover:bg-indigo-600 rounded-full transition-all duration-300">
+            <i class="fab fa-instagram text-white text-lg"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-gray-800 mt-10 pt-6 text-center text-gray-500 text-sm">
+      © <span id="year"></span> Shah Zair — All Rights Reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <!-- FontAwesome -->
+  <script src="https://kit.fontawesome.com/a2e0e6a4b4.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
